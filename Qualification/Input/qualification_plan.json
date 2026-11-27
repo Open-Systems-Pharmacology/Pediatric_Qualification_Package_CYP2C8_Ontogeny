@@ -1,9 +1,9 @@
 {
-    "$schema": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/QualificationPlan/v3.3/schemas/OSP_Qualification_Plan_Schema.json",
+    "$schema": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/QualificationPlan/v3.7/schemas/OSP_Qualification_Plan_Schema.json",
     "Projects": [
         {
             "Id": "Montelukast",
-            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Montelukast-Model/v2.0/Montelukast.json",
+            "Path": "https://raw.githubusercontent.com/Open-Systems-Pharmacology/Montelukast-Model/v2.1/Montelukast.json",
             "BuildingBlocks": []
         },
         {
